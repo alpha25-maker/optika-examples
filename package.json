@@ -1,0 +1,16 @@
+{
+  "name": "optika-examples",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Hyperliquid positioning data for agents: free and pay-per-call examples over x402 and MCP",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "free": "node free.mjs", "paid": "node paid.mjs", "agent": "node mcp.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@x402/evm": "^2.35.0",
+    "@x402/fetch": "^2.35.0",
+    "viem": "^2.58.15"
+  }
+}
