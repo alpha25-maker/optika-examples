@@ -20,6 +20,6 @@ console.log(`funding ${(f.fundingHourly * 100).toFixed(5)}% per hour`);
 console.log(`open interest $${(last.oiUsd / 1e6).toFixed(1)}M, ${((last.oi / first.oi - 1) * 100).toFixed(1)}% in coins over ${oi.data.length} hourly samples`);
 
 // Every metric has a passport with its definition, limits and known gaps.
-const passport = await get('/v1/passport/whales.net');
-console.log(`\nwhales.net: ${passport.definition}`);
+const passport = await get('/v1/passport/whales');
+console.log(`\nwhales: ${passport.definition}`);
 for (const limit of passport.limits) console.log(`- ${limit}`);

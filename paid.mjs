@@ -1,4 +1,4 @@
-// Paid: one call to whales.net, $0.01 in USDC on Base.
+// Paid: one call to whales, $0.01 in USDC on Base.
 //   PRIVATE_KEY=0x... node paid.mjs BTC
 // Use a separate wallet with a few cents of USDC. No ETH is needed for gas.
 import { wrapFetchWithPaymentFromConfig } from '@x402/fetch';
@@ -17,7 +17,7 @@ const pay = wrapFetchWithPaymentFromConfig(fetch, {
   spendControls: { maxAmountPerPayment: '$0.03' }, // refuse to sign anything larger
 });
 
-const res = await pay(`${API}/v1/whales.net?coin=${coin}`);
+const res = await pay(`${API}/v1/whales?coin=${coin}`);
 const body = await res.json();
 if (!res.ok) {
   console.error(`${res.status}: ${body.message ?? body.error}`);

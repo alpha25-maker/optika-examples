@@ -4,7 +4,7 @@ Hyperliquid positioning data for scripts and AI agents. Pay per call in USDC on 
 
 | Metric | What it returns | Price |
 |---|---|---|
-| `whales.net` | Long and short positions of the 1,000 largest wallets per coin, with median leverage | $0.01 |
+| `whales` | Long and short positions of the 1,000 largest wallets per coin, with median leverage | $0.01 |
 | `liqmap` | Clusters of their liquidation prices within 50% of the mark price | $0.01 |
 | `flow` | Hourly taker buying and selling by those wallets against everyone else: BTC, ETH, SOL, up to 7 days | $0.03 |
 | `funding`, `oi` | Hourly funding rate and open interest, up to 7 days | free |
